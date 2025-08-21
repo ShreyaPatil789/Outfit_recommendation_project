@@ -1,0 +1,67 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #f3e7fe 0%, #f7f0fa 100%);
+  font-family: 'Poppins', sans-serif;
+}
+.otpCard {
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 4px 32px rgba(80,0,120,0.09);
+  padding: 48px 36px;
+  min-width: 340px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+.otpCard h2 {
+  color: #8e24aa;
+  font-size: 2rem;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+.otpInput {
+  border: 1.5px solid #d1a9f7;
+  border-radius: 10px;
+  padding: 14px 18px;
+  font-size: 1.1rem;
+  outline: none;
+  width: 100%;
+  margin-bottom: 18px;
+  transition: border 0.2s;
+}
+.otpInput:focus {
+  border: 2px solid #a259ec;
+}
+.verifyBtn {
+  background: linear-gradient(90deg, #a259ec 0%, #fda085 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  box-shadow: 0 2px 10px #f3e7fe;
+  transition: background 0.2s;
+}
+.verifyBtn:hover {
+  background: linear-gradient(90deg, #fda085 0%, #a259ec 100%);
+}
+.resend {
+  color: #a259ec;
+  font-size: 0.98rem;
+  text-decoration: underline;
+  cursor: pointer;
+  margin-top: 8px;
+}
+@media (max-width: 600px) {
+  .otpCard {
+    padding: 24px 8px;
+    min-width: 90vw;
+  }
+}

@@ -1,0 +1,108 @@
+.container {
+  display: flex;
+  width: 100%;
+  height: 100%;
+    /*min-height: 100vh;
+  /*min-width: 100vw;*/
+  background: linear-gradient(120deg, #f6d365 0%, #fda085 100%);
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+}
+.leftSection {
+  flex: 1;
+  background: #181818;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 0;
+}
+.leftSection h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 18px;
+  letter-spacing: 1px;
+}
+.leftSection p {
+  font-size: 1.2rem;
+  opacity: 0.85;
+  margin-bottom: 40px;
+}
+.abstractArt {
+  width: 240px;
+  height: 240px;
+  margin-top: 30px;
+}
+.rightSection {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: transparent;
+}
+.loginForm {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 6px 32px 0 rgba(0,0,0,0.10);
+  padding: 36px 28px;
+  width: 100%;
+  max-width: 370px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: stretch;
+}
+.loginForm input {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 1rem;
+  margin-bottom: 4px;
+  outline: none;
+  transition: border 0.2s;
+}
+.loginForm input:focus {
+  border: 1.5px solid #fda085;
+}
+.loginForm button {
+  background: linear-gradient(90deg, #f6d365 0%, #fda085 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s;
+}
+.loginForm button:hover {
+  background: linear-gradient(90deg, #fda085 0%, #f6d365 100%);
+}
+.loginForm .forgot {
+  font-size: 0.95rem;
+  color: #888;
+  margin-top: 8px;
+  text-align: right;
+}
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+  .leftSection, .rightSection {
+    flex: none;
+    width: 100%;
+    min-height: 300px;
+  }
+  .loginForm {
+    padding: 32px 12px;
+    max-width: 95vw;
+  }
+  .abstractArt {
+    width: 140px;
+    height: 140px;
+  }
+}
