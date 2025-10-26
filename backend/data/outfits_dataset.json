@@ -1,0 +1,2002 @@
+[
+    {
+      "name": "Outfit 1",
+      "image": "https://unsplash.com/photos/a-young-man-wearing-a-yellow-and-black-jacket-2yq6Z0t0BfU?utm_source=chatgpt.com,0",
+      "tags": {
+        "occasions": [
+          "casual",
+          "office"
+        ],
+        "bodyTypes": [
+          "slim",
+          "athletic"
+        ],
+        "sizes": [
+          "XS",
+          "M"
+        ],
+        "colors": [
+          "black",
+          "yellow"
+        ],
+        "suitableSkinTones": [
+          "fair",
+          "medium"
+        ],
+        "seasons": [
+          "spring"
+        ],
+        "gender": [
+          "men"
+        ],
+        "categories": [
+          "jacket",
+          "athleisure"
+        ],
+        "styles": [
+          "streetwear",
+          "boho"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 2",
+      "image": "https://source.unsplash.com/random/600x900?fashion,1",
+      "tags": {
+        "occasions": [
+          "party",
+          "work"
+        ],
+        "bodyTypes": [
+          "athletic",
+          "average"
+        ],
+        "sizes": [
+          "S",
+          "L"
+        ],
+        "colors": [
+          "white",
+          "beige"
+        ],
+        "suitableSkinTones": [
+          "light",
+          "tan"
+        ],
+        "seasons": [
+          "summer"
+        ],
+        "gender": [
+          "women"
+        ],
+        "categories": [
+          "dress",
+          "coat"
+        ],
+        "styles": [
+          "classic",
+          "feminine"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 3",
+      "image": "https://source.unsplash.com/random/600x900?fashion,2",
+      "tags": {
+        "occasions": [
+          "formal",
+          "wedding"
+        ],
+        "bodyTypes": [
+          "average",
+          "curvy"
+        ],
+        "sizes": [
+          "M",
+          "XL"
+        ],
+        "colors": [
+          "red",
+          "pink"
+        ],
+        "suitableSkinTones": [
+          "medium",
+          "deep"
+        ],
+        "seasons": [
+          "autumn"
+        ],
+        "gender": [
+          "unisex"
+        ],
+        "categories": [
+          "suit",
+          "tshirt"
+        ],
+        "styles": [
+          "minimal",
+          "sporty"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 4",
+      "image": "https://source.unsplash.com/random/600x900?fashion,3",
+      "tags": {
+        "occasions": [
+          "office",
+          "festival"
+        ],
+        "bodyTypes": [
+          "curvy",
+          "slim"
+        ],
+        "sizes": [
+          "L",
+          "XS"
+        ],
+        "colors": [
+          "blue",
+          "purple"
+        ],
+        "suitableSkinTones": [
+          "tan",
+          "dark"
+        ],
+        "seasons": [
+          "winter"
+        ],
+        "gender": [
+          "men"
+        ],
+        "categories": [
+          "set",
+          "blazer"
+        ],
+        "styles": [
+          "boho",
+          "elegant"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 5",
+      "image": "https://source.unsplash.com/random/600x900?fashion,4",
+      "tags": {
+        "occasions": [
+          "work",
+          "brunch"
+        ],
+        "bodyTypes": [
+          "slim",
+          "athletic"
+        ],
+        "sizes": [
+          "XL",
+          "S"
+        ],
+        "colors": [
+          "green",
+          "brown"
+        ],
+        "suitableSkinTones": [
+          "deep",
+          "fair"
+        ],
+        "seasons": [
+          "all"
+        ],
+        "gender": [
+          "women"
+        ],
+        "categories": [
+          "athleisure",
+          "chinos"
+        ],
+        "styles": [
+          "feminine",
+          "preppy"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 6",
+      "image": "https://source.unsplash.com/random/600x900?fashion,5",
+      "tags": {
+        "occasions": [
+          "wedding",
+          "sports"
+        ],
+        "bodyTypes": [
+          "athletic",
+          "average"
+        ],
+        "sizes": [
+          "XS",
+          "M"
+        ],
+        "colors": [
+          "yellow",
+          "navy"
+        ],
+        "suitableSkinTones": [
+          "dark",
+          "light"
+        ],
+        "seasons": [
+          "spring"
+        ],
+        "gender": [
+          "unisex"
+        ],
+        "categories": [
+          "coat",
+          "leggings"
+        ],
+        "styles": [
+          "sporty",
+          "resort"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 7",
+      "image": "https://source.unsplash.com/random/600x900?fashion,6",
+      "tags": {
+        "occasions": [
+          "festival",
+          "gym"
+        ],
+        "bodyTypes": [
+          "average",
+          "curvy"
+        ],
+        "sizes": [
+          "S",
+          "L"
+        ],
+        "colors": [
+          "beige",
+          "grey"
+        ],
+        "suitableSkinTones": [
+          "fair",
+          "medium"
+        ],
+        "seasons": [
+          "summer"
+        ],
+        "gender": [
+          "men"
+        ],
+        "categories": [
+          "tshirt",
+          "maxi"
+        ],
+        "styles": [
+          "elegant",
+          "traditional"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 8",
+      "image": "https://source.unsplash.com/random/600x900?fashion,7",
+      "tags": {
+        "occasions": [
+          "brunch",
+          "travel"
+        ],
+        "bodyTypes": [
+          "curvy",
+          "slim"
+        ],
+        "sizes": [
+          "M",
+          "XL"
+        ],
+        "colors": [
+          "pink",
+          "gold"
+        ],
+        "suitableSkinTones": [
+          "light",
+          "tan"
+        ],
+        "seasons": [
+          "autumn"
+        ],
+        "gender": [
+          "women"
+        ],
+        "categories": [
+          "blazer",
+          "trench"
+        ],
+        "styles": [
+          "preppy",
+          "functional"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 9",
+      "image": "https://source.unsplash.com/random/600x900?fashion,8",
+      "tags": {
+        "occasions": [
+          "sports",
+          "vacation"
+        ],
+        "bodyTypes": [
+          "slim",
+          "athletic"
+        ],
+        "sizes": [
+          "L",
+          "XS"
+        ],
+        "colors": [
+          "purple",
+          "orange"
+        ],
+        "suitableSkinTones": [
+          "medium",
+          "deep"
+        ],
+        "seasons": [
+          "winter"
+        ],
+        "gender": [
+          "unisex"
+        ],
+        "categories": [
+          "chinos",
+          "cargo"
+        ],
+        "styles": [
+          "resort",
+          "cozy"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 10",
+      "image": "https://source.unsplash.com/random/600x900?fashion,9",
+      "tags": {
+        "occasions": [
+          "gym",
+          "street"
+        ],
+        "bodyTypes": [
+          "athletic",
+          "average"
+        ],
+        "sizes": [
+          "XL",
+          "S"
+        ],
+        "colors": [
+          "brown",
+          "black"
+        ],
+        "suitableSkinTones": [
+          "tan",
+          "dark"
+        ],
+        "seasons": [
+          "all"
+        ],
+        "gender": [
+          "men"
+        ],
+        "categories": [
+          "leggings",
+          "skirt"
+        ],
+        "styles": [
+          "traditional",
+          "streetwear"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 11",
+      "image": "https://source.unsplash.com/random/600x900?fashion,10",
+      "tags": {
+        "occasions": [
+          "travel",
+          "evening"
+        ],
+        "bodyTypes": [
+          "average",
+          "curvy"
+        ],
+        "sizes": [
+          "XS",
+          "M"
+        ],
+        "colors": [
+          "navy",
+          "white"
+        ],
+        "suitableSkinTones": [
+          "deep",
+          "fair"
+        ],
+        "seasons": [
+          "spring"
+        ],
+        "gender": [
+          "women"
+        ],
+        "categories": [
+          "maxi",
+          "blouse"
+        ],
+        "styles": [
+          "functional",
+          "classic"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 12",
+      "image": "https://source.unsplash.com/random/600x900?fashion,11",
+      "tags": {
+        "occasions": [
+          "vacation",
+          "date"
+        ],
+        "bodyTypes": [
+          "curvy",
+          "slim"
+        ],
+        "sizes": [
+          "S",
+          "L"
+        ],
+        "colors": [
+          "grey",
+          "red"
+        ],
+        "suitableSkinTones": [
+          "dark",
+          "light"
+        ],
+        "seasons": [
+          "summer"
+        ],
+        "gender": [
+          "unisex"
+        ],
+        "categories": [
+          "trench",
+          "polo"
+        ],
+        "styles": [
+          "cozy",
+          "minimal"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 13",
+      "image": "https://source.unsplash.com/random/600x900?fashion,12",
+      "tags": {
+        "occasions": [
+          "street",
+          "casual"
+        ],
+        "bodyTypes": [
+          "slim",
+          "athletic"
+        ],
+        "sizes": [
+          "M",
+          "XL"
+        ],
+        "colors": [
+          "gold",
+          "blue"
+        ],
+        "suitableSkinTones": [
+          "fair",
+          "medium"
+        ],
+        "seasons": [
+          "autumn"
+        ],
+        "gender": [
+          "men"
+        ],
+        "categories": [
+          "cargo",
+          "shorts"
+        ],
+        "styles": [
+          "streetwear",
+          "boho"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 14",
+      "image": "https://source.unsplash.com/random/600x900?fashion,13",
+      "tags": {
+        "occasions": [
+          "evening",
+          "party"
+        ],
+        "bodyTypes": [
+          "athletic",
+          "average"
+        ],
+        "sizes": [
+          "L",
+          "XS"
+        ],
+        "colors": [
+          "orange",
+          "green"
+        ],
+        "suitableSkinTones": [
+          "light",
+          "tan"
+        ],
+        "seasons": [
+          "winter"
+        ],
+        "gender": [
+          "women"
+        ],
+        "categories": [
+          "skirt",
+          "saree"
+        ],
+        "styles": [
+          "classic",
+          "feminine"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 15",
+      "image": "https://source.unsplash.com/random/600x900?fashion,14",
+      "tags": {
+        "occasions": [
+          "date",
+          "formal"
+        ],
+        "bodyTypes": [
+          "average",
+          "curvy"
+        ],
+        "sizes": [
+          "XL",
+          "S"
+        ],
+        "colors": [
+          "black",
+          "yellow"
+        ],
+        "suitableSkinTones": [
+          "medium",
+          "deep"
+        ],
+        "seasons": [
+          "all"
+        ],
+        "gender": [
+          "unisex"
+        ],
+        "categories": [
+          "blouse",
+          "kurta"
+        ],
+        "styles": [
+          "minimal",
+          "sporty"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 16",
+      "image": "https://source.unsplash.com/random/600x900?fashion,15",
+      "tags": {
+        "occasions": [
+          "casual",
+          "office"
+        ],
+        "bodyTypes": [
+          "curvy",
+          "slim"
+        ],
+        "sizes": [
+          "XS",
+          "M"
+        ],
+        "colors": [
+          "white",
+          "beige"
+        ],
+        "suitableSkinTones": [
+          "tan",
+          "dark"
+        ],
+        "seasons": [
+          "spring"
+        ],
+        "gender": [
+          "men"
+        ],
+        "categories": [
+          "polo",
+          "tracksuit"
+        ],
+        "styles": [
+          "boho",
+          "elegant"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 17",
+      "image": "https://source.unsplash.com/random/600x900?fashion,16",
+      "tags": {
+        "occasions": [
+          "party",
+          "work"
+        ],
+        "bodyTypes": [
+          "slim",
+          "athletic"
+        ],
+        "sizes": [
+          "S",
+          "L"
+        ],
+        "colors": [
+          "red",
+          "pink"
+        ],
+        "suitableSkinTones": [
+          "deep",
+          "fair"
+        ],
+        "seasons": [
+          "summer"
+        ],
+        "gender": [
+          "women"
+        ],
+        "categories": [
+          "shorts",
+          "knit"
+        ],
+        "styles": [
+          "feminine",
+          "preppy"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 18",
+      "image": "https://source.unsplash.com/random/600x900?fashion,17",
+      "tags": {
+        "occasions": [
+          "formal",
+          "wedding"
+        ],
+        "bodyTypes": [
+          "athletic",
+          "average"
+        ],
+        "sizes": [
+          "M",
+          "XL"
+        ],
+        "colors": [
+          "blue",
+          "purple"
+        ],
+        "suitableSkinTones": [
+          "dark",
+          "light"
+        ],
+        "seasons": [
+          "autumn"
+        ],
+        "gender": [
+          "unisex"
+        ],
+        "categories": [
+          "saree",
+          "hoodie"
+        ],
+        "styles": [
+          "sporty",
+          "resort"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 19",
+      "image": "https://source.unsplash.com/random/600x900?fashion,18",
+      "tags": {
+        "occasions": [
+          "office",
+          "festival"
+        ],
+        "bodyTypes": [
+          "average",
+          "curvy"
+        ],
+        "sizes": [
+          "L",
+          "XS"
+        ],
+        "colors": [
+          "green",
+          "brown"
+        ],
+        "suitableSkinTones": [
+          "fair",
+          "medium"
+        ],
+        "seasons": [
+          "winter"
+        ],
+        "gender": [
+          "men"
+        ],
+        "categories": [
+          "kurta",
+          "jeans"
+        ],
+        "styles": [
+          "elegant",
+          "traditional"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 20",
+      "image": "https://source.unsplash.com/random/600x900?fashion,19",
+      "tags": {
+        "occasions": [
+          "work",
+          "brunch"
+        ],
+        "bodyTypes": [
+          "curvy",
+          "slim"
+        ],
+        "sizes": [
+          "XL",
+          "S"
+        ],
+        "colors": [
+          "yellow",
+          "navy"
+        ],
+        "suitableSkinTones": [
+          "light",
+          "tan"
+        ],
+        "seasons": [
+          "all"
+        ],
+        "gender": [
+          "women"
+        ],
+        "categories": [
+          "tracksuit",
+          "boots"
+        ],
+        "styles": [
+          "preppy",
+          "functional"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 21",
+      "image": "https://source.unsplash.com/random/600x900?fashion,20",
+      "tags": {
+        "occasions": [
+          "wedding",
+          "sports"
+        ],
+        "bodyTypes": [
+          "slim",
+          "athletic"
+        ],
+        "sizes": [
+          "XS",
+          "M"
+        ],
+        "colors": [
+          "beige",
+          "grey"
+        ],
+        "suitableSkinTones": [
+          "medium",
+          "deep"
+        ],
+        "seasons": [
+          "spring"
+        ],
+        "gender": [
+          "unisex"
+        ],
+        "categories": [
+          "knit",
+          "jacket"
+        ],
+        "styles": [
+          "resort",
+          "cozy"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 22",
+      "image": "https://source.unsplash.com/random/600x900?fashion,21",
+      "tags": {
+        "occasions": [
+          "festival",
+          "gym"
+        ],
+        "bodyTypes": [
+          "athletic",
+          "average"
+        ],
+        "sizes": [
+          "S",
+          "L"
+        ],
+        "colors": [
+          "pink",
+          "gold"
+        ],
+        "suitableSkinTones": [
+          "tan",
+          "dark"
+        ],
+        "seasons": [
+          "summer"
+        ],
+        "gender": [
+          "men"
+        ],
+        "categories": [
+          "hoodie",
+          "dress"
+        ],
+        "styles": [
+          "traditional",
+          "streetwear"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 23",
+      "image": "https://source.unsplash.com/random/600x900?fashion,22",
+      "tags": {
+        "occasions": [
+          "brunch",
+          "travel"
+        ],
+        "bodyTypes": [
+          "average",
+          "curvy"
+        ],
+        "sizes": [
+          "M",
+          "XL"
+        ],
+        "colors": [
+          "purple",
+          "orange"
+        ],
+        "suitableSkinTones": [
+          "deep",
+          "fair"
+        ],
+        "seasons": [
+          "autumn"
+        ],
+        "gender": [
+          "women"
+        ],
+        "categories": [
+          "jeans",
+          "suit"
+        ],
+        "styles": [
+          "functional",
+          "classic"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 24",
+      "image": "https://source.unsplash.com/random/600x900?fashion,23",
+      "tags": {
+        "occasions": [
+          "sports",
+          "vacation"
+        ],
+        "bodyTypes": [
+          "curvy",
+          "slim"
+        ],
+        "sizes": [
+          "L",
+          "XS"
+        ],
+        "colors": [
+          "brown",
+          "black"
+        ],
+        "suitableSkinTones": [
+          "dark",
+          "light"
+        ],
+        "seasons": [
+          "winter"
+        ],
+        "gender": [
+          "unisex"
+        ],
+        "categories": [
+          "boots",
+          "set"
+        ],
+        "styles": [
+          "cozy",
+          "minimal"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 25",
+      "image": "https://source.unsplash.com/random/600x900?fashion,24",
+      "tags": {
+        "occasions": [
+          "gym",
+          "street"
+        ],
+        "bodyTypes": [
+          "slim",
+          "athletic"
+        ],
+        "sizes": [
+          "XL",
+          "S"
+        ],
+        "colors": [
+          "navy",
+          "white"
+        ],
+        "suitableSkinTones": [
+          "fair",
+          "medium"
+        ],
+        "seasons": [
+          "all"
+        ],
+        "gender": [
+          "men"
+        ],
+        "categories": [
+          "jacket",
+          "athleisure"
+        ],
+        "styles": [
+          "streetwear",
+          "boho"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 26",
+      "image": "https://source.unsplash.com/random/600x900?fashion,25",
+      "tags": {
+        "occasions": [
+          "travel",
+          "evening"
+        ],
+        "bodyTypes": [
+          "athletic",
+          "average"
+        ],
+        "sizes": [
+          "XS",
+          "M"
+        ],
+        "colors": [
+          "grey",
+          "red"
+        ],
+        "suitableSkinTones": [
+          "light",
+          "tan"
+        ],
+        "seasons": [
+          "spring"
+        ],
+        "gender": [
+          "women"
+        ],
+        "categories": [
+          "dress",
+          "coat"
+        ],
+        "styles": [
+          "classic",
+          "feminine"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 27",
+      "image": "https://source.unsplash.com/random/600x900?fashion,26",
+      "tags": {
+        "occasions": [
+          "vacation",
+          "date"
+        ],
+        "bodyTypes": [
+          "average",
+          "curvy"
+        ],
+        "sizes": [
+          "S",
+          "L"
+        ],
+        "colors": [
+          "gold",
+          "blue"
+        ],
+        "suitableSkinTones": [
+          "medium",
+          "deep"
+        ],
+        "seasons": [
+          "summer"
+        ],
+        "gender": [
+          "unisex"
+        ],
+        "categories": [
+          "suit",
+          "tshirt"
+        ],
+        "styles": [
+          "minimal",
+          "sporty"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 28",
+      "image": "https://source.unsplash.com/random/600x900?fashion,27",
+      "tags": {
+        "occasions": [
+          "street",
+          "casual"
+        ],
+        "bodyTypes": [
+          "curvy",
+          "slim"
+        ],
+        "sizes": [
+          "M",
+          "XL"
+        ],
+        "colors": [
+          "orange",
+          "green"
+        ],
+        "suitableSkinTones": [
+          "tan",
+          "dark"
+        ],
+        "seasons": [
+          "autumn"
+        ],
+        "gender": [
+          "men"
+        ],
+        "categories": [
+          "set",
+          "blazer"
+        ],
+        "styles": [
+          "boho",
+          "elegant"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 29",
+      "image": "https://source.unsplash.com/random/600x900?fashion,28",
+      "tags": {
+        "occasions": [
+          "evening",
+          "party"
+        ],
+        "bodyTypes": [
+          "slim",
+          "athletic"
+        ],
+        "sizes": [
+          "L",
+          "XS"
+        ],
+        "colors": [
+          "black",
+          "yellow"
+        ],
+        "suitableSkinTones": [
+          "deep",
+          "fair"
+        ],
+        "seasons": [
+          "winter"
+        ],
+        "gender": [
+          "women"
+        ],
+        "categories": [
+          "athleisure",
+          "chinos"
+        ],
+        "styles": [
+          "feminine",
+          "preppy"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 30",
+      "image": "https://source.unsplash.com/random/600x900?fashion,29",
+      "tags": {
+        "occasions": [
+          "date",
+          "formal"
+        ],
+        "bodyTypes": [
+          "athletic",
+          "average"
+        ],
+        "sizes": [
+          "XL",
+          "S"
+        ],
+        "colors": [
+          "white",
+          "beige"
+        ],
+        "suitableSkinTones": [
+          "dark",
+          "light"
+        ],
+        "seasons": [
+          "all"
+        ],
+        "gender": [
+          "unisex"
+        ],
+        "categories": [
+          "coat",
+          "leggings"
+        ],
+        "styles": [
+          "sporty",
+          "resort"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 31",
+      "image": "https://source.unsplash.com/random/600x900?fashion,30",
+      "tags": {
+        "occasions": [
+          "casual",
+          "office"
+        ],
+        "bodyTypes": [
+          "average",
+          "curvy"
+        ],
+        "sizes": [
+          "XS",
+          "M"
+        ],
+        "colors": [
+          "red",
+          "pink"
+        ],
+        "suitableSkinTones": [
+          "fair",
+          "medium"
+        ],
+        "seasons": [
+          "spring"
+        ],
+        "gender": [
+          "men"
+        ],
+        "categories": [
+          "tshirt",
+          "maxi"
+        ],
+        "styles": [
+          "elegant",
+          "traditional"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 32",
+      "image": "https://source.unsplash.com/random/600x900?fashion,31",
+      "tags": {
+        "occasions": [
+          "party",
+          "work"
+        ],
+        "bodyTypes": [
+          "curvy",
+          "slim"
+        ],
+        "sizes": [
+          "S",
+          "L"
+        ],
+        "colors": [
+          "blue",
+          "purple"
+        ],
+        "suitableSkinTones": [
+          "light",
+          "tan"
+        ],
+        "seasons": [
+          "summer"
+        ],
+        "gender": [
+          "women"
+        ],
+        "categories": [
+          "blazer",
+          "trench"
+        ],
+        "styles": [
+          "preppy",
+          "functional"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 33",
+      "image": "https://source.unsplash.com/random/600x900?fashion,32",
+      "tags": {
+        "occasions": [
+          "formal",
+          "wedding"
+        ],
+        "bodyTypes": [
+          "slim",
+          "athletic"
+        ],
+        "sizes": [
+          "M",
+          "XL"
+        ],
+        "colors": [
+          "green",
+          "brown"
+        ],
+        "suitableSkinTones": [
+          "medium",
+          "deep"
+        ],
+        "seasons": [
+          "autumn"
+        ],
+        "gender": [
+          "unisex"
+        ],
+        "categories": [
+          "chinos",
+          "cargo"
+        ],
+        "styles": [
+          "resort",
+          "cozy"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 34",
+      "image": "https://source.unsplash.com/random/600x900?fashion,33",
+      "tags": {
+        "occasions": [
+          "office",
+          "festival"
+        ],
+        "bodyTypes": [
+          "athletic",
+          "average"
+        ],
+        "sizes": [
+          "L",
+          "XS"
+        ],
+        "colors": [
+          "yellow",
+          "navy"
+        ],
+        "suitableSkinTones": [
+          "tan",
+          "dark"
+        ],
+        "seasons": [
+          "winter"
+        ],
+        "gender": [
+          "men"
+        ],
+        "categories": [
+          "leggings",
+          "skirt"
+        ],
+        "styles": [
+          "traditional",
+          "streetwear"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 35",
+      "image": "https://source.unsplash.com/random/600x900?fashion,34",
+      "tags": {
+        "occasions": [
+          "work",
+          "brunch"
+        ],
+        "bodyTypes": [
+          "average",
+          "curvy"
+        ],
+        "sizes": [
+          "XL",
+          "S"
+        ],
+        "colors": [
+          "beige",
+          "grey"
+        ],
+        "suitableSkinTones": [
+          "deep",
+          "fair"
+        ],
+        "seasons": [
+          "all"
+        ],
+        "gender": [
+          "women"
+        ],
+        "categories": [
+          "maxi",
+          "blouse"
+        ],
+        "styles": [
+          "functional",
+          "classic"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 36",
+      "image": "https://source.unsplash.com/random/600x900?fashion,35",
+      "tags": {
+        "occasions": [
+          "wedding",
+          "sports"
+        ],
+        "bodyTypes": [
+          "curvy",
+          "slim"
+        ],
+        "sizes": [
+          "XS",
+          "M"
+        ],
+        "colors": [
+          "pink",
+          "gold"
+        ],
+        "suitableSkinTones": [
+          "dark",
+          "light"
+        ],
+        "seasons": [
+          "spring"
+        ],
+        "gender": [
+          "unisex"
+        ],
+        "categories": [
+          "trench",
+          "polo"
+        ],
+        "styles": [
+          "cozy",
+          "minimal"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 37",
+      "image": "https://source.unsplash.com/random/600x900?fashion,36",
+      "tags": {
+        "occasions": [
+          "festival",
+          "gym"
+        ],
+        "bodyTypes": [
+          "slim",
+          "athletic"
+        ],
+        "sizes": [
+          "S",
+          "L"
+        ],
+        "colors": [
+          "purple",
+          "orange"
+        ],
+        "suitableSkinTones": [
+          "fair",
+          "medium"
+        ],
+        "seasons": [
+          "summer"
+        ],
+        "gender": [
+          "men"
+        ],
+        "categories": [
+          "cargo",
+          "shorts"
+        ],
+        "styles": [
+          "streetwear",
+          "boho"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 38",
+      "image": "https://source.unsplash.com/random/600x900?fashion,37",
+      "tags": {
+        "occasions": [
+          "brunch",
+          "travel"
+        ],
+        "bodyTypes": [
+          "athletic",
+          "average"
+        ],
+        "sizes": [
+          "M",
+          "XL"
+        ],
+        "colors": [
+          "brown",
+          "black"
+        ],
+        "suitableSkinTones": [
+          "light",
+          "tan"
+        ],
+        "seasons": [
+          "autumn"
+        ],
+        "gender": [
+          "women"
+        ],
+        "categories": [
+          "skirt",
+          "saree"
+        ],
+        "styles": [
+          "classic",
+          "feminine"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 39",
+      "image": "https://source.unsplash.com/random/600x900?fashion,38",
+      "tags": {
+        "occasions": [
+          "sports",
+          "vacation"
+        ],
+        "bodyTypes": [
+          "average",
+          "curvy"
+        ],
+        "sizes": [
+          "L",
+          "XS"
+        ],
+        "colors": [
+          "navy",
+          "white"
+        ],
+        "suitableSkinTones": [
+          "medium",
+          "deep"
+        ],
+        "seasons": [
+          "winter"
+        ],
+        "gender": [
+          "unisex"
+        ],
+        "categories": [
+          "blouse",
+          "kurta"
+        ],
+        "styles": [
+          "minimal",
+          "sporty"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 40",
+      "image": "https://source.unsplash.com/random/600x900?fashion,39",
+      "tags": {
+        "occasions": [
+          "gym",
+          "street"
+        ],
+        "bodyTypes": [
+          "curvy",
+          "slim"
+        ],
+        "sizes": [
+          "XL",
+          "S"
+        ],
+        "colors": [
+          "grey",
+          "red"
+        ],
+        "suitableSkinTones": [
+          "tan",
+          "dark"
+        ],
+        "seasons": [
+          "all"
+        ],
+        "gender": [
+          "men"
+        ],
+        "categories": [
+          "polo",
+          "tracksuit"
+        ],
+        "styles": [
+          "boho",
+          "elegant"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 41",
+      "image": "https://source.unsplash.com/random/600x900?fashion,40",
+      "tags": {
+        "occasions": [
+          "travel",
+          "evening"
+        ],
+        "bodyTypes": [
+          "slim",
+          "athletic"
+        ],
+        "sizes": [
+          "XS",
+          "M"
+        ],
+        "colors": [
+          "gold",
+          "blue"
+        ],
+        "suitableSkinTones": [
+          "deep",
+          "fair"
+        ],
+        "seasons": [
+          "spring"
+        ],
+        "gender": [
+          "women"
+        ],
+        "categories": [
+          "shorts",
+          "knit"
+        ],
+        "styles": [
+          "feminine",
+          "preppy"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 42",
+      "image": "https://source.unsplash.com/random/600x900?fashion,41",
+      "tags": {
+        "occasions": [
+          "vacation",
+          "date"
+        ],
+        "bodyTypes": [
+          "athletic",
+          "average"
+        ],
+        "sizes": [
+          "S",
+          "L"
+        ],
+        "colors": [
+          "orange",
+          "green"
+        ],
+        "suitableSkinTones": [
+          "dark",
+          "light"
+        ],
+        "seasons": [
+          "summer"
+        ],
+        "gender": [
+          "unisex"
+        ],
+        "categories": [
+          "saree",
+          "hoodie"
+        ],
+        "styles": [
+          "sporty",
+          "resort"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 43",
+      "image": "https://source.unsplash.com/random/600x900?fashion,42",
+      "tags": {
+        "occasions": [
+          "street",
+          "casual"
+        ],
+        "bodyTypes": [
+          "average",
+          "curvy"
+        ],
+        "sizes": [
+          "M",
+          "XL"
+        ],
+        "colors": [
+          "black",
+          "yellow"
+        ],
+        "suitableSkinTones": [
+          "fair",
+          "medium"
+        ],
+        "seasons": [
+          "autumn"
+        ],
+        "gender": [
+          "men"
+        ],
+        "categories": [
+          "kurta",
+          "jeans"
+        ],
+        "styles": [
+          "elegant",
+          "traditional"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 44",
+      "image": "https://source.unsplash.com/random/600x900?fashion,43",
+      "tags": {
+        "occasions": [
+          "evening",
+          "party"
+        ],
+        "bodyTypes": [
+          "curvy",
+          "slim"
+        ],
+        "sizes": [
+          "L",
+          "XS"
+        ],
+        "colors": [
+          "white",
+          "beige"
+        ],
+        "suitableSkinTones": [
+          "light",
+          "tan"
+        ],
+        "seasons": [
+          "winter"
+        ],
+        "gender": [
+          "women"
+        ],
+        "categories": [
+          "tracksuit",
+          "boots"
+        ],
+        "styles": [
+          "preppy",
+          "functional"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 45",
+      "image": "https://source.unsplash.com/random/600x900?fashion,44",
+      "tags": {
+        "occasions": [
+          "date",
+          "formal"
+        ],
+        "bodyTypes": [
+          "slim",
+          "athletic"
+        ],
+        "sizes": [
+          "XL",
+          "S"
+        ],
+        "colors": [
+          "red",
+          "pink"
+        ],
+        "suitableSkinTones": [
+          "medium",
+          "deep"
+        ],
+        "seasons": [
+          "all"
+        ],
+        "gender": [
+          "unisex"
+        ],
+        "categories": [
+          "knit",
+          "jacket"
+        ],
+        "styles": [
+          "resort",
+          "cozy"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 46",
+      "image": "https://source.unsplash.com/random/600x900?fashion,45",
+      "tags": {
+        "occasions": [
+          "casual",
+          "office"
+        ],
+        "bodyTypes": [
+          "athletic",
+          "average"
+        ],
+        "sizes": [
+          "XS",
+          "M"
+        ],
+        "colors": [
+          "blue",
+          "purple"
+        ],
+        "suitableSkinTones": [
+          "tan",
+          "dark"
+        ],
+        "seasons": [
+          "spring"
+        ],
+        "gender": [
+          "men"
+        ],
+        "categories": [
+          "hoodie",
+          "dress"
+        ],
+        "styles": [
+          "traditional",
+          "streetwear"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 47",
+      "image": "https://source.unsplash.com/random/600x900?fashion,46",
+      "tags": {
+        "occasions": [
+          "party",
+          "work"
+        ],
+        "bodyTypes": [
+          "average",
+          "curvy"
+        ],
+        "sizes": [
+          "S",
+          "L"
+        ],
+        "colors": [
+          "green",
+          "brown"
+        ],
+        "suitableSkinTones": [
+          "deep",
+          "fair"
+        ],
+        "seasons": [
+          "summer"
+        ],
+        "gender": [
+          "women"
+        ],
+        "categories": [
+          "jeans",
+          "suit"
+        ],
+        "styles": [
+          "functional",
+          "classic"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 48",
+      "image": "https://source.unsplash.com/random/600x900?fashion,47",
+      "tags": {
+        "occasions": [
+          "formal",
+          "wedding"
+        ],
+        "bodyTypes": [
+          "curvy",
+          "slim"
+        ],
+        "sizes": [
+          "M",
+          "XL"
+        ],
+        "colors": [
+          "yellow",
+          "navy"
+        ],
+        "suitableSkinTones": [
+          "dark",
+          "light"
+        ],
+        "seasons": [
+          "autumn"
+        ],
+        "gender": [
+          "unisex"
+        ],
+        "categories": [
+          "boots",
+          "set"
+        ],
+        "styles": [
+          "cozy",
+          "minimal"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 49",
+      "image": "https://source.unsplash.com/random/600x900?fashion,48",
+      "tags": {
+        "occasions": [
+          "office",
+          "festival"
+        ],
+        "bodyTypes": [
+          "slim",
+          "athletic"
+        ],
+        "sizes": [
+          "L",
+          "XS"
+        ],
+        "colors": [
+          "beige",
+          "grey"
+        ],
+        "suitableSkinTones": [
+          "fair",
+          "medium"
+        ],
+        "seasons": [
+          "winter"
+        ],
+        "gender": [
+          "men"
+        ],
+        "categories": [
+          "jacket",
+          "athleisure"
+        ],
+        "styles": [
+          "streetwear",
+          "boho"
+        ]
+      }
+    },
+    {
+      "name": "Outfit 50",
+      "image": "https://source.unsplash.com/random/600x900?fashion,49",
+      "tags": {
+        "occasions": [
+          "work",
+          "brunch"
+        ],
+        "bodyTypes": [
+          "athletic",
+          "average"
+        ],
+        "sizes": [
+          "XL",
+          "S"
+        ],
+        "colors": [
+          "pink",
+          "gold"
+        ],
+        "suitableSkinTones": [
+          "light",
+          "tan"
+        ],
+        "seasons": [
+          "all"
+        ],
+        "gender": [
+          "women"
+        ],
+        "categories": [
+          "dress",
+          "coat"
+        ],
+        "styles": [
+          "classic",
+          "feminine"
+        ]
+      }
+    }
+  ]

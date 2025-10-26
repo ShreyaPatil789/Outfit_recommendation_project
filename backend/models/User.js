@@ -9,6 +9,7 @@ const userSchema = new mongoose.Schema({
     skinTone: String,
     bodyType: String,
     bodySize: String,
+    gender: String,
     favoriteColors: [String],
     occasions: [String]
   }

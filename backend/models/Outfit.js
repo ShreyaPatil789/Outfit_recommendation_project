@@ -8,7 +8,12 @@ const outfitSchema = new mongoose.Schema({
     bodyTypes: [String],
     sizes: [String],
     colors: [String],
-    occasions: [String]
+    occasions: [String],
+    // Additional facets for richer filtering
+    seasons: [String], // e.g., ['summer','winter','spring','autumn']
+    gender: [String], // e.g., ['men','women','unisex']
+    categories: [String], // e.g., ['dress','suit','casual','athleisure']
+    styles: [String], // e.g., ['minimal','boho','streetwear','classic']
   }
 });
 

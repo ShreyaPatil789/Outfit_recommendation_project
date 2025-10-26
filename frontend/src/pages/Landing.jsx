@@ -32,11 +32,14 @@ const LandingPage = () => {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4">
-            <Link to="users/signup" className="bg-purple-600 text-white px-6 py-3 rounded shadow hover:bg-purple-700">
+            <Link to="/users/signup" className="bg-purple-600 text-white px-6 py-3 rounded shadow hover:bg-purple-700">
               Start Your Style Journey →
             </Link>
-            <Link to="/ai-analysis" className="bg-white border border-gray-300 px-6 py-3 rounded shadow hover:bg-gray-100">
-              ⚡ Try AI Analysis
+            <Link to="/preferences" className="bg-white border border-gray-300 px-6 py-3 rounded shadow hover:bg-gray-100">
+              ⚙️ Set Preferences
+            </Link>
+            <Link to="/recommendations" className="bg-white border border-gray-300 px-6 py-3 rounded shadow hover:bg-gray-100">
+              🛍️ View Recommendations
             </Link>
           </div>
 
@@ -73,3 +76,4 @@ const LandingPage = () => {
 };
 
 export default LandingPage;
+

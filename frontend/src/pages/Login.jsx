@@ -15,6 +15,7 @@ const Login = () => {
     try {
       const res = await api.post("/users/signin", formData);
       localStorage.setItem("token", res.data.token);
+      localStorage.setItem("email", formData.email);
       alert("Login successful");
       navigate("/dashboard");
     } catch (err) {

@@ -2,6 +2,7 @@ import bcrypt from "bcrypt";
 import jwt from "jsonwebtoken";
 import User from "../models/User.js";
 import Otp from "../models/Otp.js";
+import RecommendationHistory from "../models/RecommendationHistory.js";
 import { hashOtp, compareOtp } from "../utils/hashOtp.js";
 import nodemailer from "nodemailer";
 import dotenv from "dotenv";
@@ -33,6 +34,39 @@ const issueAndSendOtp = async (normalizedEmail) => {
     subject: 'Signup OTP Verification',
     text: `Your OTP is ${otp}`,
   });
+};
+
+// Update Profile (name/contactNumber)
+export const updateProfile = async (req, res) => {
+  try {
+    const { email, name, contactNumber } = req.body;
+    const normalizedEmail = email?.toLowerCase().trim();
+    if (!normalizedEmail) return res.status(400).json({ success: false, message: 'Email is required' });
+    const user = await User.findOne({ email: normalizedEmail });
+    if (!user) return res.status(404).json({ success: false, message: 'User not found' });
+    if (typeof name === 'string') user.name = name;
+    if (typeof contactNumber === 'string') user.contactNumber = contactNumber;
+    await user.save();
+    const { preferences, isVerified, createdAt, updatedAt } = user.toObject();
+    return res.status(200).json({ success: true, user: { name: user.name, email: normalizedEmail, contactNumber: user.contactNumber, isVerified, preferences, createdAt, updatedAt } });
+  } catch (e) {
+    console.error('updateProfile error:', e);
+    return res.status(500).json({ success: false, message: 'Failed to update profile' });
+  }
+};
+
+// Get Recommendation History for a user
+export const getHistory = async (req, res) => {
+  try {
+    const { email } = req.query;
+    const normalizedEmail = email?.toLowerCase().trim();
+    if (!normalizedEmail) return res.status(400).json({ success: false, message: 'Email is required' });
+    const items = await RecommendationHistory.find({ email: normalizedEmail }).sort({ createdAt: -1 }).limit(20).lean();
+    return res.status(200).json({ success: true, history: items });
+  } catch (e) {
+    console.error('getHistory error:', e);
+    return res.status(500).json({ success: false, message: 'Failed to fetch history' });
+  }
 };
 
 // Send OTP
@@ -107,7 +141,6 @@ export const signin = async (req, res) => {
 
   const user = await User.findOne({ email: normalizedEmail });
   if (!user) return res.status(404).json({ success: false, message: 'User not found' });
-  if (!user.isVerified) return res.status(401).json({ success: false, message: 'Email not verified' });
 
   if (!password || !user?.password) {
     return res.status(400).json({ success: false, message: 'Missing credentials or user password not set.' });
@@ -160,6 +193,21 @@ export const resetPassword = async (req, res) => {
   return res.status(200).json({ success: true, message: 'Password reset successful' });
 };
 
+// Get Profile
+export const getProfile = async (req, res) => {
+  try {
+    const { email } = req.query;
+    const normalizedEmail = email?.toLowerCase().trim();
+    if (!normalizedEmail) return res.status(400).json({ success: false, message: 'Email is required' });
+    const user = await User.findOne({ email: normalizedEmail }).lean();
+    if (!user) return res.status(404).json({ success: false, message: 'User not found' });
+    const { name, preferences, isVerified, createdAt, updatedAt } = user;
+    return res.status(200).json({ success: true, user: { name, email: normalizedEmail, isVerified, preferences, createdAt, updatedAt } });
+  } catch (e) {
+    console.error('getProfile error:', e);
+    return res.status(500).json({ success: false, message: 'Failed to fetch profile' });
+  }
+};
 
 export const submitPreferences = async (req, res) => {
   const { email, preferences } = req.body;
